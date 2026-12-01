@@ -1,0 +1,29 @@
+{
+  "repo": "Acer-Switch-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "Acer Switch",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Acer Switch (1 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "acer",
+    "switch"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/Acer/Switch/SA5-271",
+      "slug": "acer-switch-sa5-271-efi",
+      "title_en": "Acer Switch SA5-271",
+      "folder": "Acer-Switch-SA5-271",
+      "version": "1.0.8"
+    }
+  ]
+}
