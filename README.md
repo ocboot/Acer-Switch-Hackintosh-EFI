@@ -17,7 +17,7 @@
 
 ## Supported Models
 
-- **Acer Switch SA5-271** — [EFI Download](https://github.com/ocboot/Acer-Switch-Hackintosh-EFI/releases/download/latest/Acer-Switch-SA5-271-EFI.7z) · [Details](https://ocboot.com/acer-switch-sa5-271-efi/)
+- **Acer Switch SA5-271** — [EFI Download](https://github.com/ocboot/Acer-Switch-Hackintosh-EFI/releases/download/latest/Acer-Switch-SA5-271-EFI.7z) · [Details](https://ocboot.com/acer-switch-sa5-271-hackintosh-efi/)
 
 ## Installation Guide
 
